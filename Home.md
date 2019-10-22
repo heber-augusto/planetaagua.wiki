@@ -3,6 +3,8 @@ Some of our children and grandchildren are going to die! It's not what I do toda
 
 "Planeta Água" was published at http://planetaagua.co during the Challenge (it may be unavalable now but this a simple site wich uses google sheets as database).
 
+![Game image](https://images-2019.spaceappschallenge.org/team-photos/k4h0_Y0buRUB1G6boNSmOhG5Io4=/12212/width-800/)
+
 Project repository was cloned from https://github.com/ygordlp/planetaagua.git wich belongs to Ygor, onde of the team participants.
 
 The game site was developed using html, javascript and css. Some frameworks and libraries, such as bootstrap, have been used to facilitate their creation.
