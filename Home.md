@@ -1,11 +1,18 @@
+Challenge small description: 
+"THE CHALLENGE | RISING WATER
+Sea levels are rising around the world, and approximately 40% of the human population lives in coastal zones. Your challenge is to help communicate the impacts of rising oceans by creating a visualization tool that illustrates the changes caused by rising sea levels in your region."
+
+
 PLANETA ÁGUA: A COLLABORATIVE GAME TO DEMONSTRATE IMPACTS OF OUR DECISIONS ON INCREASING THE LEVEL OF OCEAN WATER
 Some of our children and grandchildren are going to die! It's not what I do today that's going to change that, we need to do different for 100 years and it's not what you and I do that changes it, that's what everyone will do for the rest of their lives!
 
 "Planeta Água" was published at http://planetaagua.co during the Challenge (it may be unavalable now but this a simple site wich uses google sheets as database).
 
-![Game image](https://images-2019.spaceappschallenge.org/team-photos/k4h0_Y0buRUB1G6boNSmOhG5Io4=/12212/width-800/)
+![Game image](https://raw.githubusercontent.com/heber-augusto/planetaagua/master/imgs/game-example.png)
 
 Project repository was cloned from https://github.com/ygordlp/planetaagua.git wich belongs to Ygor, onde of the team participants.
+
+During the Challenge, this description was also available at https://2019.spaceappschallenge.org/challenges/earths-oceans/rising-water/teams/planeta-agua/project.
 
 The game site was developed using html, javascript and css. Some frameworks and libraries, such as bootstrap, have been used to facilitate their creation.
 
